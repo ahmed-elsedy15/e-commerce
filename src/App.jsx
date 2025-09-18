@@ -17,7 +17,6 @@ import Blog from "./page/Blog/Blog";
 
 // صفحة تسجيل الدخول
 
-
 function App() {
   return (
     <>
@@ -43,15 +42,16 @@ function App() {
           <Route path="/products" element={<Products />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/blog" element={<Blog />} />
-          <Route path="/Cart" element={<Cart />} />
-          <Route path="/Checkout" element={<Checkout />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="/checkout" element={<Checkout />} />
           <Route path="/search" element={<SearchResults />} />
           <Route path="/favorites" element={<Favorites />} />
           <Route path="/products/:id" element={<ProductDetails />} />
           <Route path="/category/:category" element={<CategoryPage />} />
-          
+
+          {/* ✅ أي لينك مش معروف يروح للهوم */}
+          <Route path="*" element={<Home />} />
         </Routes>
-        
       </AnimatePresence>
     </>
   );
