@@ -1,0 +1,122 @@
+:root {
+  --main_color: #0090F0;
+  --p_color: #7b7b7b;
+  --bg_color: #F3F3F3;
+  --white_color: #fff;
+  --color_heading: #253237;
+  --border_color: #d6d6d5;
+}
+
+/* Main Section */
+.contact {
+  background: var(--bg_color);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-container {
+  background: var(--white_color);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  max-width: 600px;
+  width: 100%;
+}
+
+.contact-container h2 {
+  text-align: center;
+  margin-bottom: 45px;
+  color: var(--main_color);
+  font-size: 30px;
+  font-weight: 700;
+}
+.contact-container h2::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 2px;
+  background: var(--main_color);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Floating Label Form */
+.contact-form .form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 12px;
+  font-size: 16px;
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+  outline: none;
+  background: transparent;
+  color: var(--color_heading);
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--main_color);
+  box-shadow: 0 0 4px rgba(0,144,240,0.2);
+}
+
+/* Label */
+.contact-form label {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--p_color);
+  font-size: 12px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Floating effect */
+.contact-form input:focus ~ label,
+.contact-form input:valid ~ label,
+.contact-form textarea:focus ~ label,
+.contact-form textarea:valid ~ label {
+  top: 0px;
+  left: 15px;
+  font-size: 13px;
+  background: var(--white_color);
+  padding: 0 6px;
+  color: var(--main_color);
+}
+
+/* Button */
+.btn2 {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid var(--main_color);
+  background: var(--main_color);
+  color: var(--white_color);
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:hover {
+  background: #0077cc;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .contact-container {
+    padding: 25px;
+  }
+  .contact-container h2 {
+    font-size: 22px;
+  }
+}
